@@ -1,0 +1,7 @@
+Invoice,Quantity,UnitPrice,Amount
+SAMPLE-001,2,10,20
+SAMPLE-002,0,15,0
+SAMPLE-003,3,4,10
+SAMPLE-001,1,8,8
+SAMPLE-004,,5,0
+SAMPLE-005,2,unknown,10

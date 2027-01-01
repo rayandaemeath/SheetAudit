@@ -1,0 +1,8 @@
+{
+  "required": ["Invoice", "Quantity", "UnitPrice", "Amount"],
+  "numeric": ["Quantity", "UnitPrice", "Amount"],
+  "unique": ["Invoice"],
+  "products": [
+    {"quantity": "Quantity", "unit_price": "UnitPrice", "total": "Amount", "tolerance": "0.01"}
+  ]
+}
